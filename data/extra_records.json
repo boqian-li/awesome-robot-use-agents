@@ -148,5 +148,59 @@
   "topics": [],
   "summary_source": "ours (from arXiv abstract)",
   "section": "training"
+ },
+ {
+  "id": "arxiv:2612.06252",
+  "type": "paper",
+  "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+  "date": "2026-12-03",
+  "venue": null,
+  "arxiv": "2612.06252",
+  "authors": [
+   "Xinyue Zhu",
+   "Shuangyu Xie",
+   "Kaiyuan Chen",
+   "et al."
+  ],
+  "links": {
+   "paper": "https://arxiv.org/abs/2612.06252"
+  },
+  "upstream": [
+   {
+    "list": "manual",
+    "section": "Self-improvement"
+   }
+  ],
+  "kind_hints": [
+   "paper"
+  ],
+  "github": [],
+  "tags": {
+   "A1": [
+    "C"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A3g": [
+    "n/a"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "a3g_source": "manual",
+  "a3g_note": "coding agent curates demonstration code and retrains policies; it does not command the robot",
+  "topics": [
+   "selfimprove",
+   "training"
+  ],
+  "summary_source": "ours (from arXiv abstract)",
+  "section": "selfimprove"
  }
 ]

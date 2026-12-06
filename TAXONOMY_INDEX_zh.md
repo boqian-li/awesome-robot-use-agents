@@ -551,6 +551,7 @@
 
 ### n/a
 
+- [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252) <sub>2026-12-03 · A1 C · A3 n/a · A3g n/a · A5 W · 人工判定</sub>
 - [RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents](https://arxiv.org/abs/2612.02012) <sub>2026-12-01 · A1 n/a · A3 n/a · A3g n/a · A5 n/a · 人工判定</sub>
 - [Towards Agentic Embodied Intelligence](https://arxiv.org/abs/2611.40518) <sub>2026-11-30 · A1 n/a · A3 n/a · A3g n/a · A5 n/a · 人工判定</sub>
 - [Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds](https://arxiv.org/abs/2611.39809) <sub>2026-11-29 · A1 n/a · A3 n/a · A3g n/a · A5 n/a · 人工判定</sub>
@@ -1091,6 +1092,7 @@
 
 ### n/a · 不是智能体控制设置
 
+- [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252) <sub>2026-12-03 · A1 C · A3 n/a · A3g n/a · A5 W · 人工判定</sub>
 - [What Does the Success Rate Hide? Auditing Open-Weight Code-as-Policy Benchmarks for Deployment](https://arxiv.org/abs/2612.02930) <sub>2026-12-02 · A1 T,C · A3 S2 · A3g n/a · A5 ∅</sub>
 - [RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents](https://arxiv.org/abs/2612.02012) <sub>2026-12-01 · A1 n/a · A3 n/a · A3g n/a · A5 n/a · 人工判定</sub>
 - [RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?](https://arxiv.org/abs/2612.00957) <sub>2026-12-01 · A1 C · A3 S2 · A3g n/a · A5 ∅</sub>
@@ -1527,6 +1529,7 @@
 
 ### C · 代码 / 程序
 
+- [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252) <sub>2026-12-03 · A1 C · A3 n/a · A3g n/a · A5 W · 人工判定</sub>
 - [On-Policy Distillation for Compact VLM Planners in Physical Harnesses](https://arxiv.org/abs/2612.03077) <sub>2026-12-02 · A1 C · A3 S2 · A3g ? · A5 W</sub>
 - [ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation](https://arxiv.org/abs/2612.02981) <sub>2026-12-02 · A1 T,C,S · A3 S2→S1 · A3g Skill · A5 Ctx</sub>
 - [ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems](https://arxiv.org/abs/2612.02952) <sub>2026-12-02 · A1 T,C · A3 S2→S1 · A3g Skill · A5 ∅</sub>

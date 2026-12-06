@@ -8,7 +8,7 @@
 
 </div>
 
-本列表收录机器人使用智能体（robot-use agent，RUA）方面的研究。这类基础模型智能体通过工具调用、程序和学习到的技能操作机器人，并在读取机器人与传感器的返回后再做下一步决策。目前收录 607 篇论文与技术报告、77 个开源项目、38 个公开模型权重和 61 个社区演示，按五轴分类法和主题组织，并附排行榜结果和评测报告格式。最近更新：2026-12-04。
+本列表收录机器人使用智能体（robot-use agent，RUA）方面的研究。这类基础模型智能体通过工具调用、程序和学习到的技能操作机器人，并在读取机器人与传感器的返回后再做下一步决策。目前收录 608 篇论文与技术报告、77 个开源项目、38 个公开模型权重和 61 个社区演示，按五轴分类法和主题组织，并附排行榜结果和评测报告格式。最近更新：2026-12-05。
 
 ## 目录
 
@@ -81,7 +81,7 @@ A3g 标签按接收智能体输出的模块命名（混合多个层级的系统�
 | **∅** | 139 | 70 | 5 | 1 | 2 | 217 |
 | **Ctx** | 100 | 48 | 2 | 2 | 0 | 152 |
 | **Har** | 26 | 7 | 2 | 1 | 0 | 36 |
-| **W** | 47 | 69 | 0 | 6 | 8 | 130 |
+| **W** | 47 | 69 | 0 | 6 | 9 | 131 |
 | **Co** | 1 | 8 | 0 | 0 | 0 | 9 |
 | **n/a** | 0 | 0 | 0 | 0 | 63 | 63 |
 
@@ -313,9 +313,9 @@ A3g 标签按接收智能体输出的模块命名（混合多个层级的系统�
 <tr><td><img src="assets/thumbs/2403.01823.webp" width="220"></td><td><b>RT-H: Action Hierarchies Using Language</b><br><sub>Suneel Belkhale et al. · 2024-03-04</sub><br>RT-H 在任务与动作之间插入“move arm forward”这类语言动作，使差异较大的任务能共享数据，人们也可以用语言纠正策略。<br><sub>[<a href="https://arxiv.org/abs/2403.01823">论文</a>] [<a href="https://rt-hierarchy.github.io">主页</a>] · A1 n/a · A3 n/a · A5 W</sub></td></tr>
 </table>
 
-另有 54 篇见[训练开放 RUA 模型](#训练开放-rua-模型)。
+另有 47 篇见[自我改进与 RSI](#自我改进与-rsi)。
 
-另有 46 篇见[自我改进与 RSI](#自我改进与-rsi)。
+另有 54 篇见[训练开放 RUA 模型](#训练开放-rua-模型)。
 
 另有 18 篇见[基准](#基准)。
 
@@ -385,7 +385,7 @@ A3g 标签按接收智能体输出的模块命名（混合多个层级的系统�
 | S2→S1 · 智能体调用学习到的技能 | [202](TAXONOMY_INDEX_zh.md#s2s1--智能体调用学习到的技能) | [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) · [GigaEvo-Robotics](https://arxiv.org/abs/2612.02290) · [SCAR](https://arxiv.org/abs/2612.01225) |
 | S1→S2 · 按需调用智能体 | [9](TAXONOMY_INDEX_zh.md#s1s2--按需调用智能体) | [Next-Manip](https://arxiv.org/abs/2611.32533) · [REA](https://arxiv.org/abs/2610.42053) · [Which Hand Was Late? Diagnosis for Robot…](https://arxiv.org/abs/2610.37533) · [RoboDoctor](https://arxiv.org/abs/2610.35604) |
 | S2▷S1 · 智能体审查 / 引导策略 | [10](TAXONOMY_INDEX_zh.md#s2s1--智能体审查--引导策略) | [Cléo](https://cleo.blog/) · [Calibrating World Action Models](https://arxiv.org/abs/2611.30188) · [CarryOn](https://arxiv.org/abs/2610.21453) · [ACRO](https://arxiv.org/abs/2610.19677) |
-| n/a | [73](TAXONOMY_INDEX_zh.md#na) | [RoboEscape](https://arxiv.org/abs/2612.02012) · [Towards Agentic Embodied Intelligence](https://arxiv.org/abs/2611.40518) · [Self-Improving Embodied Agents](https://arxiv.org/abs/2611.39809) · [ROAM-Bench](https://arxiv.org/abs/2611.33143) |
+| n/a | [74](TAXONOMY_INDEX_zh.md#na) | [Agentic Data Curation](https://arxiv.org/abs/2612.06252) · [RoboEscape](https://arxiv.org/abs/2612.02012) · [Towards Agentic Embodied Intelligence](https://arxiv.org/abs/2611.40518) · [Self-Improving Embodied Agents](https://arxiv.org/abs/2611.39809) |
 
 ### 按控制粒度索引（A3g）
 
@@ -395,14 +395,14 @@ A3g 标签按接收智能体输出的模块命名（混合多个层级的系统�
 | Program · 代码与规约 | [121](TAXONOMY_INDEX_zh.md#program--代码与规约) | [GigaEvo-Robotics](https://arxiv.org/abs/2612.02290) · [KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893) · [SCAR](https://arxiv.org/abs/2612.01225) · [TouchMem](https://arxiv.org/abs/2612.01109) |
 | Motion · 末端位姿、路径点、关节 | [49](TAXONOMY_INDEX_zh.md#motion--末端位姿路径点关节) | [Neso](https://arxiv.org/abs/2612.02557) · [KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893) · [EmbodiedBrain](https://arxiv.org/abs/2611.39655) · [SOLVE](https://arxiv.org/abs/2611.34750) |
 | ? · 原文没有说明一次决策给出什么 | [53](TAXONOMY_INDEX_zh.md#--原文没有说明一次决策给出什么) | [On-Policy Distillation for Compact VLM Planners in…](https://arxiv.org/abs/2612.03077) · [Why Stop at Software? Recursive Self-Improvement Reaches…](https://arxiv.org/abs/2611.39816) · [Grounded Recursive Self-Improvement of Robot Agents…](https://arxiv.org/abs/2611.39595) · [Next-Manip](https://arxiv.org/abs/2611.32533) |
-| n/a · 不是智能体控制设置 | [193](TAXONOMY_INDEX_zh.md#na--不是智能体控制设置) | [What Does the Success Rate Hide? Auditing…](https://arxiv.org/abs/2612.02930) · [RoboEscape](https://arxiv.org/abs/2612.02012) · [RoboSimReady](https://arxiv.org/abs/2612.00957) · [Cléo](https://cleo.blog/) |
+| n/a · 不是智能体控制设置 | [194](TAXONOMY_INDEX_zh.md#na--不是智能体控制设置) | [Agentic Data Curation](https://arxiv.org/abs/2612.06252) · [What Does the Success Rate Hide? Auditing…](https://arxiv.org/abs/2612.02930) · [RoboEscape](https://arxiv.org/abs/2612.02012) · [RoboSimReady](https://arxiv.org/abs/2612.00957) |
 
 ### 按动作接口索引（A1）
 
 | 标签 | 论文数 | 最新 |
 |---|--:|---|
 | T · 工具调用 | [235](TAXONOMY_INDEX_zh.md#t--工具调用) | [ActiveMoMa](https://arxiv.org/abs/2612.03729) · [EmbodiEvo](https://arxiv.org/abs/2612.03276) · [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) |
-| C · 代码 / 程序 | [254](TAXONOMY_INDEX_zh.md#c--代码--程序) | [On-Policy Distillation for Compact VLM Planners in…](https://arxiv.org/abs/2612.03077) · [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) · [What Does the Success Rate Hide? Auditing…](https://arxiv.org/abs/2612.02930) |
+| C · 代码 / 程序 | [255](TAXONOMY_INDEX_zh.md#c--代码--程序) | [Agentic Data Curation](https://arxiv.org/abs/2612.06252) · [On-Policy Distillation for Compact VLM Planners in…](https://arxiv.org/abs/2612.03077) · [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) |
 | N · 原生软件栈（终端、ROS 2） | [22](TAXONOMY_INDEX_zh.md#n--原生软件栈终端ros-2) | [RESET](https://arxiv.org/abs/2611.31894) · [RoboInF](https://arxiv.org/abs/2611.30555) · [Objectives as Policies](https://arxiv.org/abs/2611.18298) · [Reins](https://arxiv.org/abs/2611.16632) |
 | S · 调用学习到的技能（VLA） | [202](TAXONOMY_INDEX_zh.md#s--调用学习到的技能vla) | [ANCHOR](https://arxiv.org/abs/2612.02981) · [GigaEvo-Robotics](https://arxiv.org/abs/2612.02290) · [SCAR](https://arxiv.org/abs/2612.01225) · [Harness²](https://arxiv.org/abs/2611.41846) |
 | ? · 摘要中无法判断 | [20](TAXONOMY_INDEX_zh.md#--摘要中无法判断) | [HeMeR](https://arxiv.org/abs/2611.16487) · [BioMARS 2.0](https://arxiv.org/abs/2611.12139) · [Closing the Dynamics Gap through Self-Directed Robotic…](https://arxiv.org/abs/2611.02691) · [RetroNav](https://arxiv.org/abs/2610.35172) |
@@ -465,16 +465,17 @@ A3g 标签按接收智能体输出的模块命名（混合多个层级的系统�
 ### 模型权重改进（A5 = W）
 
 <table>
+<tr><td><img src="assets/thumbs/2612.06252.webp" width="182"></td><td><b>Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates</b><br><sub>Xinyue Zhu et al. · 2026-12-03</sub><br>让 coding agent 反复改写生成示范的特权代码、重训策略并分析失败，11 个单任务的平均成功率从 34.5% 提升到 98.0%。<br><sub>[<a href="https://arxiv.org/abs/2612.06252">论文</a>] · A1 C · A3 n/a · A5 W</sub></td></tr>
 <tr><td><img src="assets/thumbs/2612.02290.webp" width="220"></td><td><b>GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots</b><br><sub>Egor Cherepanov et al. · 2026-12-01</sub><br>GigaEvo-Robotics 用编码智能体和质量多样性搜索演化闭环控制器程序，把技能和规划器存入持久库，在 14 个 BEHAVIOR-1K 任务上的平均 Q-score 为 0.689。<br><sub>[<a href="https://arxiv.org/abs/2612.02290">论文</a>] · A1 C,S · A3 S2→S1 · A3g Program · A5 W</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.39655.webp" width="176"></td><td><b>EmbodiedBrain: 3D Visual Harness for Embodied Agents</b><br><sub>Xinze Du et al. · 2026-11-29</sub><br>EmbodiedBrain 是一个带可插拔任务接口的 3D harness，VLM 在其中自行管理记忆库，并在鸟瞰图上指点来选择导航目标。<br><sub>[<a href="https://arxiv.org/abs/2611.39655">论文</a>] [<a href="https://aim-uofa.github.io/EmbodiedBrain/">主页</a>] · A1 C · A3 S2 · A3g Motion · A5 W</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.32238.webp" width="220"></td><td><b>Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation</b><br><sub>Kaipeng Fang et al. · 2026-11-24</sub><br>训练带有明确交接边界的操作策略，使负责编排的智能体在调用前就知道每个策略从哪些初始状态出发是可靠的。<br><sub>[<a href="https://arxiv.org/abs/2611.32238">论文</a>] [<a href="https://kaipengfang.github.io/bapl-agentic-manip">主页</a>] · A1 S · A3 S2→S1 · A3g Skill · A5 W (S1)</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.31894.webp" width="220"></td><td><b>RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments</b><br><sub>Zheng Sun et al. · 2026-11-24</sub><br>RESET 让编码智能体在依据一次真实示范重建的仿真世界中演化任务图和技能代码，冻结后的程序在 280 次真实机器人试验中成功率为 80%。<br><sub>[<a href="https://arxiv.org/abs/2611.31894">论文</a>] [<a href="https://github.com/ZainZh/RESET">代码 ★41</a>] [<a href="https://zainzh.github.io/RESET/">主页</a>] · A1 C,N,S · A3 S2 · A3g Program · A5 W</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.31098.webp" width="121"></td><td><b>Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation</b><br><sub>Jinzhong Gu et al. · 2026-11-23</sub><br>Real2Worlds2Real 让调用工具的智能体从少量图像构建数字孪生和多样的数字表亲，并在其中进行数据生成和策略训练，同时把验证过的流程保存为可复用技能。<br><sub>[<a href="https://arxiv.org/abs/2611.31098">论文</a>] [<a href="https://github.com/real2worlds2real/real2worlds2real">代码 ★224</a>] [<a href="https://real2worlds2real.github.io/">主页</a>] · A1 T · A3 S2→S1 · A3g Skill · A5 W</sub></td></tr>
-<tr><td><img src="assets/thumbs/2611.27797.webp" width="220"></td><td><b>EvoTER: Evolving Embodied Agents via Tool-Use Experience and Reflection</b><br><sub>Yingting Zhou et al. · 2026-11-20</sub><br>EvoTER 通过 Explorer、Diagnoser 和 Validator 三个角色把工具使用轨迹转化为技能，只保留能提高任务成功率的修订，在模型权重固定的情况下将仿真成功率从 53.60% 提升到 80.40%。<br><sub>[<a href="https://arxiv.org/abs/2611.27797">论文</a>] [<a href="https://evoter-project.github.io/">主页</a>] · A1 T · A3 S2 · A3g Skill · A5 W</sub></td></tr>
 </table>
-<details><summary>展开其余 40 条</summary>
+<details><summary>展开其余 41 条</summary>
 
 <table>
+<tr><td><img src="assets/thumbs/2611.27797.webp" width="220"></td><td><b>EvoTER: Evolving Embodied Agents via Tool-Use Experience and Reflection</b><br><sub>Yingting Zhou et al. · 2026-11-20</sub><br>EvoTER 通过 Explorer、Diagnoser 和 Validator 三个角色把工具使用轨迹转化为技能，只保留能提高任务成功率的修订，在模型权重固定的情况下将仿真成功率从 53.60% 提升到 80.40%。<br><sub>[<a href="https://arxiv.org/abs/2611.27797">论文</a>] [<a href="https://evoter-project.github.io/">主页</a>] · A1 T · A3 S2 · A3g Skill · A5 W</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.19196.webp" width="220"></td><td><b>Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations</b><br><sub>Chen Liu and Nikolaus Correll · 2026-11-14</sub><br>Ego2Sim2Humanoid 通过智能体式 real-to-sim 重建和 RL 跟踪，把第一人称眼镜录制的数据转化为经物理验证的人形机器人轨迹，仅用这些轨迹微调的 GR00T N1.7 即可在 Unitree G1 上完成移动操作。<br><sub>[<a href="https://arxiv.org/abs/2611.19196">论文</a>] · A1 S · A3 S2→S1 · A3g Skill · A5 W</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.18176.webp" width="202"></td><td><b>ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents</b><br><sub>Yundi Cai et al. · 2026-11-13</sub><br>ESI 把 LLM-VLA 智能体当作一个系统进行后训练，同时更新 LLM 提示、两部分共用的技能接口和 VLA 权重，在十个 RoboDojo 任务上平均成功率为 49.41%。<br><sub>[<a href="https://arxiv.org/abs/2611.18176">论文</a>] [<a href="https://github.com/ZERITH-ZLab/ESI">代码 ★9</a>] [<a href="https://zerith.com/blog/esi/">主页</a>] · A1 C,S · A3 S2→S1 · A3g Skill · A5 W</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.17394.webp" width="220"></td><td><b>Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training</b><br><sub>Gongyue Teng et al. · 2026-11-12</sub><br>Agentic-Teacher 的编码智能体编写闭环代码策略，从 VLA 失败的状态出发采集示范，用这些示范后训练后，pi0 在 LIBERO-10 上的成功率从 79.4% 提升到 87.8%。<br><sub>[<a href="https://arxiv.org/abs/2611.17394">论文</a>] · A1 T,C,S · A3 S2→S1 · A3g Program · A5 W</sub></td></tr>

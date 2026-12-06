@@ -8,7 +8,7 @@ English · <a href="README_zh.md">中文</a>
 
 </div>
 
-This list collects research on robot-use agents (RUAs): foundation-model agents that operate a robot through tool calls, programs and learned skills, and decide again after reading what the robot and its sensors return. It covers 607 papers and technical reports, 77 open-source projects, 38 open model checkpoints and 61 community demonstrations, organized by a five-axis taxonomy and by topic, together with leaderboard results and a format for reporting evaluations. Last updated 2026-12-04.
+This list collects research on robot-use agents (RUAs): foundation-model agents that operate a robot through tool calls, programs and learned skills, and decide again after reading what the robot and its sensors return. It covers 608 papers and technical reports, 77 open-source projects, 38 open model checkpoints and 61 community demonstrations, organized by a five-axis taxonomy and by topic, together with leaderboard results and a format for reporting evaluations. Last updated 2026-12-05.
 
 ## Contents
 
@@ -81,7 +81,7 @@ A3g labels, named after what consumes the agent's output (a system that mixes le
 | **∅** | 139 | 70 | 5 | 1 | 2 | 217 |
 | **Ctx** | 100 | 48 | 2 | 2 | 0 | 152 |
 | **Har** | 26 | 7 | 2 | 1 | 0 | 36 |
-| **W** | 47 | 69 | 0 | 6 | 8 | 130 |
+| **W** | 47 | 69 | 0 | 6 | 9 | 131 |
 | **Co** | 1 | 8 | 0 | 0 | 0 | 9 |
 | **n/a** | 0 | 0 | 0 | 0 | 63 | 63 |
 
@@ -313,9 +313,9 @@ Influential works picked from the whole list, grouped by design.
 <tr><td><img src="assets/thumbs/2403.01823.webp" width="220"></td><td><b>RT-H: Action Hierarchies Using Language</b><br><sub>Suneel Belkhale et al. · 2024-03-04</sub><br>RT-H inserts language motions such as "move arm forward" between task and action, letting dissimilar tasks share data and letting people correct the policy in words.<br><sub>[<a href="https://arxiv.org/abs/2403.01823">Paper</a>] [<a href="https://rt-hierarchy.github.io">Project</a>] · A1 n/a · A3 n/a · A5 W</sub></td></tr>
 </table>
 
-54 more in [Training Open RUA Models](#training-open-rua-models).
+47 more in [Self-Improvement and RSI](#self-improvement-and-rsi).
 
-46 more in [Self-Improvement and RSI](#self-improvement-and-rsi).
+54 more in [Training Open RUA Models](#training-open-rua-models).
 
 18 more in [Benchmarks](#benchmarks).
 
@@ -385,7 +385,7 @@ Influential works picked from the whole list, grouped by design.
 | S2→S1 · agent calls a learned skill | [202](TAXONOMY_INDEX.md#s2s1--agent-calls-a-learned-skill) | [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) · [GigaEvo-Robotics](https://arxiv.org/abs/2612.02290) · [SCAR](https://arxiv.org/abs/2612.01225) |
 | S1→S2 · agent on demand | [9](TAXONOMY_INDEX.md#s1s2--agent-on-demand) | [Next-Manip](https://arxiv.org/abs/2611.32533) · [REA](https://arxiv.org/abs/2610.42053) · [Which Hand Was Late? Diagnosis for Robot…](https://arxiv.org/abs/2610.37533) · [RoboDoctor](https://arxiv.org/abs/2610.35604) |
 | S2▷S1 · agent reviews / steers the policy | [10](TAXONOMY_INDEX.md#s2s1--agent-reviews--steers-the-policy) | [Cléo](https://cleo.blog/) · [Calibrating World Action Models](https://arxiv.org/abs/2611.30188) · [CarryOn](https://arxiv.org/abs/2610.21453) · [ACRO](https://arxiv.org/abs/2610.19677) |
-| n/a | [73](TAXONOMY_INDEX.md#na) | [RoboEscape](https://arxiv.org/abs/2612.02012) · [Towards Agentic Embodied Intelligence](https://arxiv.org/abs/2611.40518) · [Self-Improving Embodied Agents](https://arxiv.org/abs/2611.39809) · [ROAM-Bench](https://arxiv.org/abs/2611.33143) |
+| n/a | [74](TAXONOMY_INDEX.md#na) | [Agentic Data Curation](https://arxiv.org/abs/2612.06252) · [RoboEscape](https://arxiv.org/abs/2612.02012) · [Towards Agentic Embodied Intelligence](https://arxiv.org/abs/2611.40518) · [Self-Improving Embodied Agents](https://arxiv.org/abs/2611.39809) |
 
 ### Index by Control Granularity (A3g)
 
@@ -395,14 +395,14 @@ Influential works picked from the whole list, grouped by design.
 | Program · code and specifications | [121](TAXONOMY_INDEX.md#program--code-and-specifications) | [GigaEvo-Robotics](https://arxiv.org/abs/2612.02290) · [KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893) · [SCAR](https://arxiv.org/abs/2612.01225) · [TouchMem](https://arxiv.org/abs/2612.01109) |
 | Motion · end-effector pose, waypoint, joint | [49](TAXONOMY_INDEX.md#motion--end-effector-pose-waypoint-joint) | [Neso](https://arxiv.org/abs/2612.02557) · [KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893) · [EmbodiedBrain](https://arxiv.org/abs/2611.39655) · [SOLVE](https://arxiv.org/abs/2611.34750) |
 | ? · the source does not say what one decision commands | [53](TAXONOMY_INDEX.md#--the-source-does-not-say-what-one-decision-commands) | [On-Policy Distillation for Compact VLM Planners in…](https://arxiv.org/abs/2612.03077) · [Why Stop at Software? Recursive Self-Improvement Reaches…](https://arxiv.org/abs/2611.39816) · [Grounded Recursive Self-Improvement of Robot Agents…](https://arxiv.org/abs/2611.39595) · [Next-Manip](https://arxiv.org/abs/2611.32533) |
-| n/a · not an agent control setup | [193](TAXONOMY_INDEX.md#na--not-an-agent-control-setup) | [What Does the Success Rate Hide? Auditing…](https://arxiv.org/abs/2612.02930) · [RoboEscape](https://arxiv.org/abs/2612.02012) · [RoboSimReady](https://arxiv.org/abs/2612.00957) · [Cléo](https://cleo.blog/) |
+| n/a · not an agent control setup | [194](TAXONOMY_INDEX.md#na--not-an-agent-control-setup) | [Agentic Data Curation](https://arxiv.org/abs/2612.06252) · [What Does the Success Rate Hide? Auditing…](https://arxiv.org/abs/2612.02930) · [RoboEscape](https://arxiv.org/abs/2612.02012) · [RoboSimReady](https://arxiv.org/abs/2612.00957) |
 
 ### Index by Action Interface (A1)
 
 | Label | Papers | Most recent |
 |---|--:|---|
 | T · tool calls | [235](TAXONOMY_INDEX.md#t--tool-calls) | [ActiveMoMa](https://arxiv.org/abs/2612.03729) · [EmbodiEvo](https://arxiv.org/abs/2612.03276) · [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) |
-| C · code / programs | [254](TAXONOMY_INDEX.md#c--code--programs) | [On-Policy Distillation for Compact VLM Planners in…](https://arxiv.org/abs/2612.03077) · [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) · [What Does the Success Rate Hide? Auditing…](https://arxiv.org/abs/2612.02930) |
+| C · code / programs | [255](TAXONOMY_INDEX.md#c--code--programs) | [Agentic Data Curation](https://arxiv.org/abs/2612.06252) · [On-Policy Distillation for Compact VLM Planners in…](https://arxiv.org/abs/2612.03077) · [ANCHOR](https://arxiv.org/abs/2612.02981) · [ReSOAR](https://arxiv.org/abs/2612.02952) |
 | N · native stack (terminal, ROS 2) | [22](TAXONOMY_INDEX.md#n--native-stack-terminal-ros-2) | [RESET](https://arxiv.org/abs/2611.31894) · [RoboInF](https://arxiv.org/abs/2611.30555) · [Objectives as Policies](https://arxiv.org/abs/2611.18298) · [Reins](https://arxiv.org/abs/2611.16632) |
 | S · learned-skill (VLA) invocation | [202](TAXONOMY_INDEX.md#s--learned-skill-vla-invocation) | [ANCHOR](https://arxiv.org/abs/2612.02981) · [GigaEvo-Robotics](https://arxiv.org/abs/2612.02290) · [SCAR](https://arxiv.org/abs/2612.01225) · [Harness²](https://arxiv.org/abs/2611.41846) |
 | ? · not determinable from the abstract | [20](TAXONOMY_INDEX.md#--not-determinable-from-the-abstract) | [HeMeR](https://arxiv.org/abs/2611.16487) · [BioMARS 2.0](https://arxiv.org/abs/2611.12139) · [Closing the Dynamics Gap through Self-Directed Robotic…](https://arxiv.org/abs/2611.02691) · [RetroNav](https://arxiv.org/abs/2610.35172) |
@@ -465,16 +465,17 @@ Influential works picked from the whole list, grouped by design.
 ### Weights Improve (A5 = W)
 
 <table>
+<tr><td><img src="assets/thumbs/2612.06252.webp" width="182"></td><td><b>Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates</b><br><sub>Xinyue Zhu et al. · 2026-12-03</sub><br>A coding agent repeatedly rewrites the privileged demo code, retrains the policy and analyzes failures, raising average success on 11 single tasks from 34.5% to 98.0%.<br><sub>[<a href="https://arxiv.org/abs/2612.06252">Paper</a>] · A1 C · A3 n/a · A5 W</sub></td></tr>
 <tr><td><img src="assets/thumbs/2612.02290.webp" width="220"></td><td><b>GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots</b><br><sub>Egor Cherepanov et al. · 2026-12-01</sub><br>GigaEvo-Robotics evolves closed-loop controller programs with coding agents and quality-diversity search, keeping skills and planners in a persistent library, and averages a Q-score of 0.689 on 14 BEHAVIOR-1K tasks.<br><sub>[<a href="https://arxiv.org/abs/2612.02290">Paper</a>] · A1 C,S · A3 S2→S1 · A3g Program · A5 W</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.39655.webp" width="176"></td><td><b>EmbodiedBrain: 3D Visual Harness for Embodied Agents</b><br><sub>Xinze Du et al. · 2026-11-29</sub><br>EmbodiedBrain is a 3D harness in which a VLM manages its own memory bank and points on bird's-eye views to pick navigation targets, with pluggable task interfaces.<br><sub>[<a href="https://arxiv.org/abs/2611.39655">Paper</a>] [<a href="https://aim-uofa.github.io/EmbodiedBrain/">Project</a>] · A1 C · A3 S2 · A3g Motion · A5 W</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.32238.webp" width="220"></td><td><b>Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation</b><br><sub>Kaipeng Fang et al. · 2026-11-24</sub><br>Trains manipulation policies with explicit handoff boundaries, so the orchestrating agent knows from which start states each policy is reliable before calling it.<br><sub>[<a href="https://arxiv.org/abs/2611.32238">Paper</a>] [<a href="https://kaipengfang.github.io/bapl-agentic-manip">Project</a>] · A1 S · A3 S2→S1 · A3g Skill · A5 W (S1)</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.31894.webp" width="220"></td><td><b>RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments</b><br><sub>Zheng Sun et al. · 2026-11-24</sub><br>RESET has coding agents evolve task graphs and skill code in a simulated world rebuilt from one real demonstration, and the frozen programs succeed in 80% of 280 real-robot trials.<br><sub>[<a href="https://arxiv.org/abs/2611.31894">Paper</a>] [<a href="https://github.com/ZainZh/RESET">Code ★41</a>] [<a href="https://zainzh.github.io/RESET/">Project</a>] · A1 C,N,S · A3 S2 · A3g Program · A5 W</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.31098.webp" width="121"></td><td><b>Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation</b><br><sub>Jinzhong Gu et al. · 2026-11-23</sub><br>Real2Worlds2Real has a tool-calling agent build digital twins and varied digital cousins from a few images, then run data generation and policy training there, saving validated procedures as reusable skills.<br><sub>[<a href="https://arxiv.org/abs/2611.31098">Paper</a>] [<a href="https://github.com/real2worlds2real/real2worlds2real">Code ★224</a>] [<a href="https://real2worlds2real.github.io/">Project</a>] · A1 T · A3 S2→S1 · A3g Skill · A5 W</sub></td></tr>
-<tr><td><img src="assets/thumbs/2611.27797.webp" width="220"></td><td><b>EvoTER: Evolving Embodied Agents via Tool-Use Experience and Reflection</b><br><sub>Yingting Zhou et al. · 2026-11-20</sub><br>EvoTER uses Explorer, Diagnoser and Validator roles to turn tool-use trajectories into skills, keeping revisions only if task success improves, raising simulated success from 53.60% to 80.40% with fixed weights.<br><sub>[<a href="https://arxiv.org/abs/2611.27797">Paper</a>] [<a href="https://evoter-project.github.io/">Project</a>] · A1 T · A3 S2 · A3g Skill · A5 W</sub></td></tr>
 </table>
-<details><summary>Show 40 more</summary>
+<details><summary>Show 41 more</summary>
 
 <table>
+<tr><td><img src="assets/thumbs/2611.27797.webp" width="220"></td><td><b>EvoTER: Evolving Embodied Agents via Tool-Use Experience and Reflection</b><br><sub>Yingting Zhou et al. · 2026-11-20</sub><br>EvoTER uses Explorer, Diagnoser and Validator roles to turn tool-use trajectories into skills, keeping revisions only if task success improves, raising simulated success from 53.60% to 80.40% with fixed weights.<br><sub>[<a href="https://arxiv.org/abs/2611.27797">Paper</a>] [<a href="https://evoter-project.github.io/">Project</a>] · A1 T · A3 S2 · A3g Skill · A5 W</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.19196.webp" width="220"></td><td><b>Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations</b><br><sub>Chen Liu and Nikolaus Correll · 2026-11-14</sub><br>Ego2Sim2Humanoid turns egocentric glasses recordings into physically verified humanoid trajectories through agentic real-to-sim reconstruction and RL tracking, used alone to fine-tune GR00T N1.7 for loco-manipulation on a Unitree G1.<br><sub>[<a href="https://arxiv.org/abs/2611.19196">Paper</a>] · A1 S · A3 S2→S1 · A3g Skill · A5 W</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.18176.webp" width="202"></td><td><b>ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents</b><br><sub>Yundi Cai et al. · 2026-11-13</sub><br>ESI post-trains an LLM-VLA agent as one system, jointly updating LLM prompts, the skill interface both parts share and VLA weights, for 49.41% average success over ten RoboDojo tasks.<br><sub>[<a href="https://arxiv.org/abs/2611.18176">Paper</a>] [<a href="https://github.com/ZERITH-ZLab/ESI">Code ★9</a>] [<a href="https://zerith.com/blog/esi/">Project</a>] · A1 C,S · A3 S2→S1 · A3g Skill · A5 W</sub></td></tr>
 <tr><td><img src="assets/thumbs/2611.17394.webp" width="220"></td><td><b>Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training</b><br><sub>Gongyue Teng et al. · 2026-11-12</sub><br>Agentic-Teacher's coding agent writes closed-loop code policies that collect demonstrations from states where a VLA fails, and post-training on them lifts pi0 on LIBERO-10 from 79.4% to 87.8%.<br><sub>[<a href="https://arxiv.org/abs/2611.17394">Paper</a>] · A1 T,C,S · A3 S2→S1 · A3g Program · A5 W</sub></td></tr>

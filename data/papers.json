@@ -1,5 +1,61 @@
 [
  {
+  "id": "arxiv:2612.06252",
+  "type": "paper",
+  "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+  "date": "2026-12-03",
+  "venue": null,
+  "arxiv": "2612.06252",
+  "authors": [
+   "Xinyue Zhu",
+   "Shuangyu Xie",
+   "Kaiyuan Chen",
+   "et al."
+  ],
+  "links": {
+   "paper": "https://arxiv.org/abs/2612.06252"
+  },
+  "upstream": [
+   {
+    "list": "manual",
+    "section": "Self-improvement"
+   }
+  ],
+  "kind_hints": [
+   "paper"
+  ],
+  "github": [],
+  "tags": {
+   "A1": [
+    "C"
+   ],
+   "A2": [],
+   "A3": [
+    "n/a"
+   ],
+   "A3g": [
+    "n/a"
+   ],
+   "A4": [
+    "E"
+   ],
+   "A5": [
+    "W"
+   ]
+  },
+  "tag_source": "manual",
+  "a3g_source": "rules",
+  "a3g_note": "coding agent curates demonstration code and retrains policies; it does not command the robot",
+  "topics": [
+   "selfimprove",
+   "training"
+  ],
+  "summary_source": "ours (from arXiv abstract)",
+  "section": "selfimprove",
+  "summary": "A coding agent repeatedly rewrites the privileged demo code, retrains the policy and analyzes failures, raising average success on 11 single tasks from 34.5% to 98.0%.",
+  "summary_zh": "让 coding agent 反复改写生成示范的特权代码、重训策略并分析失败，11 个单任务的平均成功率从 34.5% 提升到 98.0%。"
+ },
+ {
   "id": "arxiv:2612.03729",
   "type": "paper",
   "title": "ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation",
